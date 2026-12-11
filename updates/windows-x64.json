@@ -1,4 +1,4 @@
 {
-  "payload": "{\"schemaVersion\":1,\"version\":\"0.80.0\",\"platform\":\"win32\",\"arch\":\"x64\",\"url\":\"https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/v0.80.0/mekyeonwa-0.80.0-windows-setup.exe\",\"size\":140169630,\"sha512\":\"NymqJF1leff1XhyDqjBwaTB/pzANrxxXJ8q3IHV7rhjJDpjSTocXnRPLcim2gjtJek4ajcZ2hc2Y4NJO1B9dvg==\",\"issuedAt\":\"2026-12-10T11:47:25.793Z\",\"expiresAt\":\"2027-01-09T11:47:25.793Z\"}",
-  "signature": "K2gCkBIawYawzXm7Hx0su/IeD1GQ9mvcidfa2z89KRsBFlq5oX75TPSBXe+7r6o/Ee4Zye9QoeG8yrHoxdzsAA=="
+  "payload": "{\"schemaVersion\":1,\"version\":\"0.80.1\",\"platform\":\"win32\",\"arch\":\"x64\",\"url\":\"https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/v0.80.1/mekyeonwa-0.80.1-windows-setup.exe\",\"size\":140170712,\"sha512\":\"bS//Vhjp5StM7hLLeN0MnQUXVmV9C5NoACezeKUdddksI/85xqvUSoPXzhvU4A9GxLg9KnHVxPYDPRvKL2eTlg==\",\"issuedAt\":\"2026-12-11T12:12:12.520Z\",\"expiresAt\":\"2027-01-10T12:12:12.520Z\"}",
+  "signature": "xMOmnTPSZRmuuhAsR1i4qrwrvO1FWZpLVw4r6P+br6P/Zm17Us6TdvzkL4mRVA3XBOUivzm4N0u07/mjml5dAQ=="
 }
