@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T11:25:03.061Z",
+  "updatedAt": "2026-12-14T13:12:51.119Z",
   "domains": [
     {
       "id": "maple",
@@ -9,9 +9,9 @@
       "enabled": true,
       "order": 10,
       "catalog": {
-        "url": "https://raw.githubusercontent.com/bjpaku-pixel/mekyeonwa-releases/main/catalogs/maple/2d0d92e0f0a0984e3c571f97037292f7ce1bd76da88292895b304e5afeda440b.json",
+        "url": "https://raw.githubusercontent.com/bjpaku-pixel/mekyeonwa-releases/main/catalogs/maple/e5262103a8e7627d488ec573e52e2514891cf8ec8efe2cdad76bbbb02fdc5fc9.json",
         "size": 14205,
-        "sha256": "2d0d92e0f0a0984e3c571f97037292f7ce1bd76da88292895b304e5afeda440b"
+        "sha256": "e5262103a8e7627d488ec573e52e2514891cf8ec8efe2cdad76bbbb02fdc5fc9"
       }
     },
     {
