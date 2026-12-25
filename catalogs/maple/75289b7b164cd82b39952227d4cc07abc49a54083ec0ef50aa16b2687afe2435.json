@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 2,
+  "domainId": "maple",
+  "updatedAt": "2026-12-25T17:18:58.786Z",
+  "packs": [
+    {
+      "manifest": {
+        "id": "boss-analysis",
+        "name": "보스 분석",
+        "version": "1.1.2",
+        "description": "연무장 실측·직업 표본 비교와 직접 등록 기준 대비 보스 분석. 검증된 공통 보스 컷은 아직 제공하지 않습니다.",
+        "minAppVersion": "0.76.0",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/boss-analysis-1.1.2.mekpack",
+      "sha256": "5a3a91d8cadb64d8706565a271d2faf8734a46920933303c306574fc6f7458ee",
+      "size": 895891,
+      "addedAt": "2026-12-06",
+      "modifiedAt": "2026-12-26",
+      "categoryId": "boss"
+    },
+    {
+      "manifest": {
+        "id": "boss-calculator",
+        "name": "보스 계산기",
+        "version": "1.2.1",
+        "minAppVersion": "0.75.1",
+        "description": "보스 아이템을 판 메소를 파티원에게 나누는 분배 계산기, 캐릭터별 주간 결정석 수익과 메이플ID 90개 제한을 계산하는 결정석 계산기, 공식 업데이트 안내로 정리한 결정석 가격표를 담았어요. 경매장·교환 수수료와 MVP·PC방 혜택까지 계산해요.",
+        "permissions": [
+          "storage"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/boss-calculator-1.2.1.mekpack",
+      "sha256": "e4ce77c067053e2b264feb3921eb6143c312ef707c3fb3f90ba908e9449d932a",
+      "size": 948479,
+      "addedAt": "2026-12-21",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "boss"
+    },
+    {
+      "manifest": {
+        "id": "boss-extreme-lotus",
+        "name": "익스트림 스우",
+        "version": "1.1.8",
+        "minAppVersion": "0.26.0",
+        "description": "보스 연습 메모와 행동·관찰·구간을 직접 타임라인에 정리합니다. 항목을 추가·편집하고 드래그로 시간을 조정하며 기존 빌드를 보존합니다.",
+        "permissions": [
+          "storage"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/boss-extreme-lotus-1.1.8.mekpack",
+      "sha256": "881dd0be6964b0a4d9a880b87aedb5834be4a7cef6d44d1a4e8dcd70723da57c",
+      "size": 113099,
+      "addedAt": "2026-11-04",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "boss"
+    },
+    {
+      "manifest": {
+        "id": "cash-simulator",
+        "name": "캐시 체험",
+        "version": "1.0.1",
+        "minAppVersion": "0.75.1",
+        "description": "위습의 원더베리와 플래티넘 애플을 열고 루나 크리스탈로 펫을 합성해 보는 체험이에요. 원하는 것이 나올 때까지 몇 개, 얼마가 드는지와 내 운이 어느 정도인지도 보여 줘요. 체험이라 실제 캐시는 쓰지 않아요.",
+        "permissions": [
+          "storage"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/cash-simulator-1.0.1.mekpack",
+      "sha256": "1fb5346055da2f6cfedb718ebeaed73e7f62e5899a24ea6c3f873fc842e64c7c",
+      "size": 184757,
+      "addedAt": "2026-12-24",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "cash"
+    },
+    {
+      "manifest": {
+        "id": "enhance-additional-option",
+        "name": "추가 옵션",
+        "version": "1.7.4",
+        "minAppVersion": "0.75.1",
+        "description": "무기군별 1~5추를 비교하고 캐릭터의 현재 무기 추옵을 확인하세요. 추가옵션 재설정 전후의 옵션·합산 수치와 API 기준 예상 전투력을 비교하고 기존 확률표를 확인합니다.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/enhance-additional-option-1.7.4.mekpack",
+      "sha256": "81437751038aa16cb9348c4a6337ef45b679efb2d202818fe48d5e2d0e1cdf31",
+      "size": 748705,
+      "addedAt": "2026-11-13",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "enhancement"
+    },
+    {
+      "manifest": {
+        "id": "enhance-potential",
+        "name": "잠재능력/에디셔널",
+        "version": "1.18.3",
+        "minAppVersion": "0.75.1",
+        "description": "메이플스토리 홈페이지 확률 안내를 참고해 잠재능력·에디셔널 재설정을 체험하고, 부위별 목표 옵션과 등급 상승 천장을 포함한 기대값을 확인해요. 캐릭터 장비를 불러오고 내 계정의 재설정·큐브 기록을 모아 볼 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup",
+          "nexon.history"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/enhance-potential-1.18.3.mekpack",
+      "sha256": "a7d82d9e6c7ab744ff046968762ce281ebca174e5f65d016a0a6b56103966e31",
+      "size": 1012996,
+      "addedAt": "2026-11-12",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "enhancement"
+    },
+    {
+      "manifest": {
+        "id": "enhance-prime-cube",
+        "name": "프라임 큐브",
+        "version": "1.1.2",
+        "minAppVersion": "0.75.1",
+        "description": "메이플스토리 홈페이지 확률 안내를 참고해 프라임 큐브·프라임 에디셔널 큐브를 체험하고, 첫 줄을 고정했을 때 목표 옵션까지의 기대값을 메소 재설정과 비교해 확인해요. 캐릭터 장비를 불러와 레전드리 장비로 바로 계산할 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/enhance-prime-cube-1.1.2.mekpack",
+      "sha256": "55ab1f2ae9bf128169118a1b21880437ee68383de547630675c455660f3f61ba",
+      "size": 986833,
+      "addedAt": "2026-12-17",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "enhancement"
+    },
+    {
+      "manifest": {
+        "id": "enhance-soul",
+        "name": "소울 증폭/잠재",
+        "version": "1.6.3",
+        "minAppVersion": "0.57.0",
+        "description": "소울 부여·소울 증폭·소울 잠재능력을 게임처럼 체험하고, 목표 단계와 원하는 옵션까지 필요한 횟수·메소·에테르를 계산해요. 캐릭터 이름으로 무기를 불러와 그 무기로 체험할 수 있어요. 내 계정의 소울 잠재능력 재설정 기록도 모아 볼 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup",
+          "nexon.history"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/enhance-soul-1.6.3.mekpack",
+      "sha256": "0bf080ea01761b92cecdbea3eee5c914eca81ee2b9ddfdb9da59168e7c6dd8ef",
+      "size": 376724,
+      "addedAt": "2026-11-13",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "enhancement"
+    },
+    {
+      "manifest": {
+        "id": "enhance-starforce",
+        "name": "스타포스",
+        "version": "1.4.3",
+        "minAppVersion": "0.75.1",
+        "description": "장비를 게임처럼 스타포스 강화해 보고, 스타캐치·파괴 방지·썬데이 메이플·할인을 넣어 목표 성까지 필요한 메소와 파괴 횟수를 계산해요. 캐릭터 이름으로 장비를 불러와 그 장비로 체험할 수 있어요. 내 계정의 스타포스 강화 기록도 모아 볼 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup",
+          "nexon.history"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/enhance-starforce-1.4.3.mekpack",
+      "sha256": "18c07751dd1cd34630e5f7c4bf0e2495c6bd6b4160dbac880e571b503de5d41d",
+      "size": 250156,
+      "addedAt": "2026-11-13",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "enhancement"
+    },
+    {
+      "manifest": {
+        "id": "enhance-stones",
+        "name": "시드링/연마·신마석",
+        "version": "1.1.8",
+        "minAppVersion": "0.55.0",
+        "description": "리스트레인트 링·컨티뉴어스 링을 생명의 연마석·신념의 연마석으로 연마하고 생명의 보스 반지 상자를 열어 보며, 목표 레벨까지 필요한 연마석·메소를 계산해요. 캐릭터 이름으로 반지를 불러와 그 반지로 체험할 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/enhance-stones-1.1.8.mekpack",
+      "sha256": "7e0277995e682c8f7a7342f707d3a16a3f2c138804d6d7115213f7808cb4d867",
+      "size": 182512,
+      "addedAt": "2026-11-13",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "enhancement"
+    },
+    {
+      "manifest": {
+        "id": "event-sunday-maple",
+        "name": "썬데이 메이플",
+        "version": "1.2.0",
+        "minAppVersion": "0.56.2",
+        "description": "이번 주 썬데이 메이플 공지가 올라왔는지 확인하고, 2018년 10월부터 매주 나온 혜택을 지도와 혜택별 기록으로 봐요. 지난 기록으로 계산한 참고 순위도 있어요. 메이플스토리 홈페이지 공지 기준으로 메켜놔가 정리했어요.",
+        "permissions": [
+          "storage",
+          "nexon.events"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/event-sunday-maple-1.2.0.mekpack",
+      "sha256": "4881ade670e748a5756742055759b50bc20fc8fab06c6a4bc38aeed751217cd0",
+      "size": 184370,
+      "addedAt": "2026-11-16",
+      "modifiedAt": "2026-12-23",
+      "categoryId": "events"
+    },
+    {
+      "manifest": {
+        "id": "guide-job-change",
+        "name": "직업 변경 준비",
+        "version": "1.0.1",
+        "minAppVersion": "0.75.1",
+        "description": "2027년 1월 21일에 나오는 직업 변경권을 쓰기 전에, 지금 캐릭터가 다른 직업이 되면 주스탯·링크·유니온 효과·장비가 어떻게 바뀌는지 나란히 보여 주고, 미리 확인할 것과 드는 비용을 정리해요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/guide-job-change-1.0.1.mekpack",
+      "sha256": "7898fd7b0734d841ca36a4041500cd88970001f4ad712fc30e55b8b80193219d",
+      "size": 143659,
+      "addedAt": "2026-12-23",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "guide"
+    },
+    {
+      "manifest": {
+        "id": "guide-power-100m",
+        "name": "주스탯 6만",
+        "version": "3.1.1",
+        "minAppVersion": "0.91.0",
+        "description": "같은 직업 주스탯 6만대 사람들과 견줘 내 장비 점수를 매기고, 상위·평균·하위 템과 딜이 많이 오르는 스펙업 순서, 연무장 딜을 보여 줘요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/guide-power-100m-3.1.1.mekpack",
+      "sha256": "1fc0599ad3164bb915aa14620abf5581895a28131121d2e75fccc0196a776501",
+      "size": 340329,
+      "addedAt": "2026-11-20",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "guidebook"
+    },
+    {
+      "manifest": {
+        "id": "guide-stat-100k",
+        "name": "주스탯 10만",
+        "version": "2.1.1",
+        "minAppVersion": "0.91.0",
+        "description": "같은 직업 주스탯 10만대 사람들과 견줘 내 장비 점수를 매기고, 상위·평균·하위 템과 딜이 많이 오르는 스펙업 순서, 연무장 딜을 보여 줘요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/guide-stat-100k-2.1.1.mekpack",
+      "sha256": "6e239b4c207f00949752854986509135c900921071b6e9ae109405e71030f9de",
+      "size": 340333,
+      "addedAt": "2026-12-21",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "guidebook"
+    },
+    {
+      "manifest": {
+        "id": "maple-boss-income",
+        "name": "보스 수익",
+        "version": "1.4.2",
+        "minAppVersion": "0.41.0",
+        "description": "잡은 주간·월간 보스의 결정석 수익을 달력으로 모아 보세요. 넥슨 API로 이번 주 잡은 보스를 확인해 골라 넣고, 파티 인원과 가격표를 직접 정할 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.character"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/maple-boss-income-1.4.2.mekpack",
+      "sha256": "62f2b93f0d6aec0a32fb8b94685937bf2c0e85b527f1258b0f9def7efc7e2916",
+      "size": 913147,
+      "addedAt": "2026-11-04",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "other"
+    },
+    {
+      "manifest": {
+        "id": "maple-calendar",
+        "name": "메이플 달력",
+        "version": "1.3.6",
+        "minAppVersion": "0.35.0",
+        "description": "메이플스토리 공식 이벤트의 종료일과 개인 일정·약속을 달력에서 확인하세요. 숙제 스케줄러는 별도 기능으로 설치합니다.",
+        "permissions": [
+          "storage",
+          "nexon.events"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/maple-calendar-1.3.6.mekpack",
+      "sha256": "36f124e8792c7fa5ec44c10758470456cd8a9f4777ca0e0ba615991f8ece0b82",
+      "size": 98789,
+      "addedAt": "2026-10-18",
+      "modifiedAt": "2026-12-26",
+      "categoryId": "events"
+    },
+    {
+      "manifest": {
+        "id": "maple-growth-history",
+        "name": "캐릭터 성장 기록",
+        "version": "1.0.1",
+        "minAppVersion": "0.91.0",
+        "description": "캐릭터가 하루에 경험치를 얼마나 올렸는지 최근 7일·30일·90일·1년 그래프로 보여 주고, 지금 속도로 다음 레벨이 되는 날을 알려 줘요. 메이플 홈에 넣은 캐릭터의 최근 7일 성장을 한 번에 볼 수도 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/maple-growth-history-1.0.1.mekpack",
+      "sha256": "58aad60ab8ce00af47bc10eecdfc5172233011999c75693ee4a7428d0cfa4fdc",
+      "size": 118593,
+      "addedAt": "2026-12-23",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "other"
+    },
+    {
+      "manifest": {
+        "id": "maple-scheduler",
+        "name": "스케줄러",
+        "version": "1.25.1",
+        "minAppVersion": "0.76.1",
+        "description": "메이플 홈에서 선택한 모든 캐릭터의 숙제와 보스 완료 현황을 확인하세요. 홈 영역의 순서를 바꾸고 자동 스케줄러에서 장착 아이템과 옵션 만료일을 관리할 수 있습니다.",
+        "permissions": [
+          "storage",
+          "nexon.character"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/maple-scheduler-1.25.1.mekpack",
+      "sha256": "f8a1b96bd571433330677bf9378d179a8fabba45813616f4826d44cc01591a1a",
+      "size": 1332824,
+      "addedAt": "2026-10-28",
+      "modifiedAt": "2026-12-26",
+      "categoryId": "scheduler"
+    },
+    {
+      "manifest": {
+        "id": "progression-ability",
+        "name": "어빌리티",
+        "version": "1.1.5",
+        "minAppVersion": "0.46.0",
+        "description": "메이플스토리 홈페이지 확률 안내를 참고해 어빌리티 재설정(명성치·고급 재설정·미라클 서큘레이터)을 체험하고, 원하는 옵션이 나올 확률과 필요한 횟수·명성치를 계산해요. 캐릭터 이름으로 어빌리티와 남은 명성치를 불러올 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/progression-ability-1.1.5.mekpack",
+      "sha256": "d852295e27e6503d33fb3f82229801ce564e86a9a2573ec26d984dfd9daf76a8",
+      "size": 204660,
+      "addedAt": "2026-11-18",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "progression"
+    },
+    {
+      "manifest": {
+        "id": "progression-hexa",
+        "name": "HEXA 계산기",
+        "version": "1.0.1",
+        "minAppVersion": "0.75.1",
+        "description": "6차 코어를 목표 레벨까지 올리는 데 드는 솔 에르다와 조각을 계산해요. HEXA 스탯은 메인 레벨이 어디까지 오를지 확률로 보여 주고, 언제 초기화하는 게 조각이 적게 드는지 알려 줘요. 캐릭터를 불러오면 지금 레벨을 채워 줘요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/progression-hexa-1.0.1.mekpack",
+      "sha256": "5930985dcc1069ae8e594bcf4bc96540cc70c15441d157cef3d67b7ebc7a7fa9",
+      "size": 144227,
+      "addedAt": "2026-12-23",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "progression"
+    },
+    {
+      "manifest": {
+        "id": "progression-link-union",
+        "name": "링크/유니온",
+        "version": "1.3.2",
+        "minAppVersion": "0.76.1",
+        "description": "직업별 링크 스킬 1~3레벨 효과와 유니온 등급별 효과를 한곳에서 확인하세요. 12칸 링크 조합 합계와 내 유니온 효과를 계산하고, 목적별 추천 조합과 부캐 육성 순서를 참고할 수 있어요.",
+        "permissions": [
+          "storage",
+          "nexon.character",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/progression-link-union-1.3.2.mekpack",
+      "sha256": "72946e98e13d4de2909326dbee470fc1a92fd4017e3afe0d86c9c4e5b1d2f814",
+      "size": 988673,
+      "addedAt": "2026-11-04",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "progression"
+    },
+    {
+      "manifest": {
+        "id": "progression-optimization",
+        "name": "내실 최적화",
+        "version": "1.8.1",
+        "minAppVersion": "0.46.0",
+        "description": "공식 API로 장비·어빌리티·하이퍼·링크·유니온·심볼·코어·아티팩트를 조회합니다. 메켜놔의 계산 조건으로 해석 가능한 프리셋과 내실 배분을 비교하고, 제외 이유와 API 원본 전투력을 구분해 보여 줍니다.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/progression-optimization-1.8.1.mekpack",
+      "sha256": "33eca15dda6f61752748569be73e4d29e99d254b9246fc6421ba81303c152bb9",
+      "size": 513235,
+      "addedAt": "2026-11-05",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "progression"
+    },
+    {
+      "manifest": {
+        "id": "progression-symbol",
+        "name": "심볼 계산기",
+        "version": "1.0.1",
+        "minAppVersion": "0.91.0",
+        "description": "아케인·어센틱·그랜드·프라임 어센틱심볼을 다음 레벨과 만렙까지 올리는 데 남은 개수, 날짜, 메소를 계산해요. 어센틱 스펙트럼은 목표까지 드는 횟수와 메소를 확률로 보여 주고, 연습으로 돌려 볼 수도 있어요. 캐릭터를 불러오면 심볼 레벨과 성장치를 채워 줘요.",
+        "permissions": [
+          "storage",
+          "nexon.lookup"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/progression-symbol-1.0.1.mekpack",
+      "sha256": "7cee6847df64900d856c76f2315c220759f17e1420333fb267bbf82e38dc7d01",
+      "size": 169480,
+      "addedAt": "2026-12-23",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "progression"
+    },
+    {
+      "manifest": {
+        "id": "weapon-liberation",
+        "name": "해방 계산기",
+        "version": "1.2.1",
+        "minAppVersion": "0.75.1",
+        "description": "제네시스 해방(어둠의 흔적), 데스티니 해방(대적자의 결의), 아스트라 해방(에리온의 조각·격전의 흔적)이 언제 끝나는지 계산해요. 지금 단계와 모은 양, 매주 잡는 보스만 고르면 완료 날짜와 주차별 표가 바로 나와요.",
+        "permissions": [
+          "storage"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-maple/weapon-liberation-1.2.1.mekpack",
+      "sha256": "2dcf4421baecd1f7352d810c4ce2d30f0ac4e0148963570ead2b647dd99e8744",
+      "size": 956561,
+      "addedAt": "2026-12-21",
+      "modifiedAt": "2026-12-25",
+      "categoryId": "other"
+    }
+  ]
+}
