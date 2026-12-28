@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T07:43:56.624Z",
+  "updatedAt": "2026-12-28T12:22:39.313Z",
   "domains": [
     {
       "id": "maple",
@@ -9,9 +9,9 @@
       "enabled": true,
       "order": 10,
       "catalog": {
-        "url": "https://raw.githubusercontent.com/bjpaku-pixel/mekyeonwa-releases/main/catalogs/maple/d995abb403a29eb9af4da2bce92dba00d60161121e50108f30880e9fe38fd2a0.json",
-        "size": 22972,
-        "sha256": "d995abb403a29eb9af4da2bce92dba00d60161121e50108f30880e9fe38fd2a0"
+        "url": "https://raw.githubusercontent.com/bjpaku-pixel/mekyeonwa-releases/main/catalogs/maple/e3678a859ec88b0797bffc1daadcd3e72cd0aaff9994d219af7bc093a159bfb7.json",
+        "size": 22974,
+        "sha256": "e3678a859ec88b0797bffc1daadcd3e72cd0aaff9994d219af7bc093a159bfb7"
       }
     },
     {
@@ -21,9 +21,9 @@
       "enabled": true,
       "order": 20,
       "catalog": {
-        "url": "https://raw.githubusercontent.com/bjpaku-pixel/mekyeonwa-releases/main/catalogs/personal/5d5b52d2c8923e441d80e4ae11c466bce2d3183d1662337a3f8f03480bb94be5.json",
+        "url": "https://raw.githubusercontent.com/bjpaku-pixel/mekyeonwa-releases/main/catalogs/personal/70f6aa2cf3ae3932df4d877d1991b9adaa10802fcbb53eaf38f9ac066233e944.json",
         "size": 886,
-        "sha256": "5d5b52d2c8923e441d80e4ae11c466bce2d3183d1662337a3f8f03480bb94be5"
+        "sha256": "70f6aa2cf3ae3932df4d877d1991b9adaa10802fcbb53eaf38f9ac066233e944"
       }
     },
     {
