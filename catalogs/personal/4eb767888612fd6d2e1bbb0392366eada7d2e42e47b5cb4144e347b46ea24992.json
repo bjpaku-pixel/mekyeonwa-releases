@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "domainId": "personal",
+  "updatedAt": "2027-01-01T14:34:25.914Z",
+  "packs": [
+    {
+      "manifest": {
+        "id": "everyday-calculator",
+        "name": "생활 계산기",
+        "version": "2.0.0",
+        "minAppVersion": "0.22.0",
+        "description": "말하듯 적으면 줄마다 바로 답이 나오는 계산기예요. 할인, 단가 비교, 모임 정산, 시급, 세금, 이자, 날짜, 단위, 환율 도구도 있어요.",
+        "permissions": [
+          "storage"
+        ]
+      },
+      "url": "https://github.com/bjpaku-pixel/mekyeonwa-releases/releases/download/packs-personal/everyday-calculator-2.0.0.mekpack",
+      "sha256": "77ce2c6f33fee1ea8499b6d7a15cb6660aeb3cdcb68b9449a1afd7217bea24a2",
+      "size": 267804,
+      "addedAt": "2026-10-22",
+      "modifiedAt": "2026-12-27",
+      "categoryId": "calculation"
+    }
+  ]
+}
